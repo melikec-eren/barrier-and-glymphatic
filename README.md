@@ -63,6 +63,10 @@ Mitochondrial scores in Zeisel cortex: astrocytes 1.202, microglia 0.830, endoth
 
 Mouse throughout. Two of the three datasets come from the same laboratory and protocol, so they are not independent in the way the word usually implies. Endothelial and astrocyte identity in Zeisel was assigned by marker score rather than by the authors' own clustering, and a handful of cells appear in more than one selection. Effect sizes are small everywhere, and the reliability analysis says part of that is measurement.
 
+## Code
+
+The scoring, the nulls and the power calculations come from [mitoscore](https://github.com/melikec-eren/mitoscore), a small tested package pulled out of this work.
+
 ## Public data
 
 - Mouse brain vasculature: GEO GSE98816
