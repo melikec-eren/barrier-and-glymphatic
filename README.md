@@ -1,5 +1,7 @@
 # Is the blood-brain barrier expensive to hold shut?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25801776.svg)](https://doi.org/10.5281/zenodo.25801776)
+
 A barrier is work, or so I assumed. Brain endothelial cells keep tight junctions closed, run efflux pumps and move solutes against gradients. Water through aquaporins, the glymphatic side, is passive and should cost nothing. If mitochondrial investment follows function rather than lineage, those two should come apart cleanly. I wrote four questions down before looking, and the data answered a different question than the one I asked.
 
 ## What I predicted, and when
