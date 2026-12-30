@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this analysis, please cite it as below.
+title: "Is the blood-brain barrier expensive to hold shut?"
+abstract: >-
+  Four pre-specified questions about mitochondrial investment in the
+  neurovascular unit, tested across three public single-cell datasets.
+  The barrier association in brain endothelium rests on Mfsd2a alone and
+  does not replicate; the astrocyte result turns out to mark an identity
+  programme rather than water transport. Includes the power calculation
+  that showed one replication test could never have detected its own effect.
+authors:
+  - family-names: Eren
+    given-names: Melike Cansel
+    orcid: https://orcid.org/0000-0001-8629-6145
+date-released: 2026-12-30
+license: MIT
+repository-code: https://github.com/melikec-eren/barrier-and-glymphatic
+keywords:
+  - blood-brain barrier
+  - glymphatic system
+  - mitochondria
+  - single-cell transcriptomics
+  - pre-registration
