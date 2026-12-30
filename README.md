@@ -50,8 +50,9 @@ I predicted that Aqp4-high astrocytes would not differ in mitochondrial score, s
 
 Aqp4 is not special, though. Aldoc, a glycolytic enzyme, scores higher at 0.438, and Gfap reaches 0.349. Removing the first two principal components does not touch it; PC1 turns out to be depth, correlating 0.976 with it, and taking it out raises Aqp4 to 0.454 and Aldoc to 0.599. The tidy rule I reached for, active transport costs and passive does not, dies here too: Kcnj10 is a passive channel and gives 0.058, but Aqp4 is also a passive channel and gives 0.454.
 
-My guess, and it is a guess, is that this is endfoot identity rather than water transport. Aqp4 concentrates at perivascular endfeet, and endfoot-rich astrocytes may simply be a more metabolically loaded subtype. That is being tested on a branch rather than asserted here.
+I guessed endfoot identity, since Aqp4 concentrates at perivascular endfeet, and tested it on a branch. It failed: a five-gene endfoot score reached only 0.176, inside the random-gene null whose 95th percentile is 0.215, and removing it left Aqp4 at 0.445. My threshold of 0.2 had been set from a power calculation against zero rather than against the null, so that test was unwinnable before it began, which is the same mistake twice in one day.
 
+The answer was a module. The fifty genes most correlated with Aqp4 across astrocytes, none of them transport genes, reach 0.604 against a null whose 95th percentile is 0.181, and removing them drops Aqp4 to 0.019. Run identifier, standing in for region and batch, moves it only from 0.454 to 0.389. Depth runs the other way and hides the effect rather than creating it: raw the association is 0.173, and removing depth lifts it to 0.604. So Aqp4 carries nothing of its own. It labels an astrocyte identity programme, and the sentence that survives is that astrocytes expressing that programme more strongly carry more mitochondrial investment. The full record is in [aqp4_module.md](aqp4_module.md).
 ## Q4, exploratory
 
 Mitochondrial scores in Zeisel cortex: astrocytes 1.202, microglia 0.830, endothelium 0.639. Microglia sit between the vessel wall and the astrocytes, resembling neither.
