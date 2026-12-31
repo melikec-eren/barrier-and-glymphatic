@@ -67,6 +67,10 @@ Mouse throughout. Two of the three datasets come from the same laboratory and pr
 
 The scoring, the nulls and the power calculations come from [mitoscore](https://github.com/melikec-eren/mitoscore), a small tested package pulled out of this work.
 
+## Replication
+
+The astrocyte identity module that carried the association in Zeisel was frozen as a fifty-gene list and tested, unchanged, in the Allen mouse cortex SMART-Seq dataset. The pre-specified test replicated: r = 0.351 after depth residualisation, against a random-set null whose ninety-fifth percentile is 0.288, with an empirical p of 0.0075. The secondary statistic the pre-specification also demanded did not replicate: with the two leading components of expression removed the correlation falls to -0.063 in Allen, while the identical procedure applied to Zeisel leaves it at 0.549. Both numbers, and what can and cannot be concluded from the pair, are written up in [aqp4_module.md](aqp4_module.md).
+
 ## Public data
 
 - Mouse brain vasculature: GEO GSE98816
